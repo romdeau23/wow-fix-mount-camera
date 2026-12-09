@@ -43,7 +43,7 @@ function addon.onSpellcastSent(_frame, _event, _unit, target, _castGuid, spellId
         -- load and cache a display ID once
         if not issecretvalue(target) and target ~= nil then
             -- target is non-nil (mount casts seem to always use a nil target)
-            -- mark as a non-mount spell right away
+            -- mark as a rejected right away
             spellCache[spellId] = false
             return
         end
@@ -61,7 +61,7 @@ function addon.onSpellcastSent(_frame, _event, _unit, target, _castGuid, spellId
     end
 
     -- a mount spell is about to be cast
-    -- preload its display, if not loaded already (somehow this fixes the camera bug - don't ask me why)
+    -- preload its display if not loaded already (somehow this fixes the camera bug - don't ask me why)
     if displayId ~= loadedDisplayId then
         addon.loadMountDisplay(displayId)
     end

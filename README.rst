@@ -8,7 +8,9 @@ It *should* work with any mount, but I've confirmed myself that it fixes these:
 - Grand Expedition Yak
 - Ban-Lu, Grandmaster's Companion
 - Cobalt Pterrordax
+- Spring Butterfly
 - Timely Buzzbee
+- Treetop Highmountain Eagle
 
 
 Known limitations
