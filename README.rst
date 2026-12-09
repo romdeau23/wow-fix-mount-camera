@@ -1,5 +1,5 @@
-Fix Mount Camera
-################
+Fix Mount Camera (WoW addon)
+############################
 
 This tiny addon tries to fix the camera height bug that some mounts have.
 
