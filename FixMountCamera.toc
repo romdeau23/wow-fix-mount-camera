@@ -1,0 +1,20 @@
+## Interface: 120107
+## Title: Fix Mount Camera
+## Version: 0.1.0
+## Author: romdeau23
+## Notes: Fix the camera height bug that some mounts have
+## IconTexture: Interface\AddOns\FixMountCamera\icon
+## X-Website: https://github.com/romdeau23/wow-fix-mount-camera
+## Category: Collections
+## Category-deDE: Kriegsmeutesammlungen
+## Category-esES: Colecciones de banda guerrera
+## Category-esMX: Colecciones de tropa
+## Category-frFR: Collections du bataillon
+## Category-itIT: Collezioni della Brigata
+## Category-koKR: 수집
+## Category-ptBR: Coleções do Bando de Guerra
+## Category-ruRU: Коллекции отряда
+## Category-zhCN: 战团藏品
+## Category-zhTW: 戰隊收藏
+
+main.lua
