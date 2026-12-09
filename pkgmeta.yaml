@@ -1,0 +1,3 @@
+package-as: FixMountCamera
+ignore:
+    - README.rst
